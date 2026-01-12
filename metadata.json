@@ -1,0 +1,9 @@
+
+{
+  "name": "MedArchive - Professional Medical Resource Repository",
+  "description": "A sophisticated knowledge management system for medical professionals and students, featuring AI-powered document summarization, medical grounding search, and categorized resource organization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
